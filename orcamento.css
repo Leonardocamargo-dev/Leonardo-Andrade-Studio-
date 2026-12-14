@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #050814;
+  color: #f1f5f9;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.tela-central {
+  width: 100%;
+  max-width: 540px;
+}
+
+.caixa-orcamento {
+  background-color: #0b1124;
+  border: 1px solid #1e293b;
+  border-top: 4px solid #dc2626;
+  border-radius: 10px;
+  padding: 36px;
+  text-align: center;
+}
+
+.etiqueta {
+  display: inline-block;
+  color: #ef4444;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.caixa-orcamento h1 {
+  color: #ffffff;
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.caixa-orcamento p {
+  color: #cbd5e1;
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+}
+
+.lista-contatos {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.item-contato {
+  background-color: #101832;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  padding: 16px 20px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.item-contato:hover {
+  border-color: #dc2626;
+  background-color: #141e3d;
+}
+
+.item-contato strong {
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.item-contato span {
+  color: #ef4444;
+  font-size: 0.9rem;
+  word-break: break-all;
+}
+
+.btn-voltar {
+  display: inline-block;
+  background-color: #dc2626;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-voltar:hover {
+  background-color: #b91c1c;
+}
